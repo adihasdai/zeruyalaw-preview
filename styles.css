@@ -555,3 +555,21 @@ footer .cols{grid-template-columns:1.3fr 1fr 1.1fr .8fr}
 /* mobile bar icons */
 .mobile-bar .btn{gap:8px}
 .mobile-bar .mb-ic{width:19px;height:19px;flex:none;color:var(--gold-2)}
+
+/* ===== Mobile header: menu at the start side, language dropdown next to it, logo at the end side ===== */
+.lang-dd{display:none;position:relative}
+.lang-dd summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;height:40px;padding:0 10px;border:1px solid var(--night-line);color:#d6dcdd;font-size:13px;font-weight:500}
+.lang-dd summary::-webkit-details-marker{display:none}
+.lang-dd summary svg{width:10px;height:6px;transition:transform .2s}
+.lang-dd[open] summary svg{transform:rotate(180deg)}
+.lang-menu{position:absolute;top:calc(100% + 6px);inset-inline-start:0;background:var(--night-2);border:1px solid var(--night-line);min-width:120px;padding:6px;display:grid;z-index:60;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.lang-menu a{color:#d6dcdd;text-decoration:none;padding:9px 10px;font-size:14.5px}
+.lang-menu a:hover{background:rgba(255,255,255,.06);color:#fff}
+@media (max-width:1060px){
+  header.site .wrap{justify-content:flex-start}
+  .menu-toggle{order:1}
+  .lang-dd{display:block;order:2}
+  .brand{order:3;margin-inline-start:auto}
+  .hdr-actions{display:none}
+  .nav-langs{display:none !important}
+}
