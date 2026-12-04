@@ -573,3 +573,12 @@ footer .cols{grid-template-columns:1.3fr 1fr 1.1fr .8fr}
   .hdr-actions{display:none}
   .nav-langs{display:none !important}
 }
+
+/* hamburger menu button */
+.menu-toggle{width:44px;height:40px;padding:0 !important;display:none;align-items:center;justify-content:center}
+@media (max-width:1060px){.menu-toggle{display:flex}}
+.menu-toggle .hb{width:24px;height:24px;stroke:#EBE6E3;stroke-width:1.6;stroke-linecap:round;fill:none}
+.menu-toggle .hb path{transition:transform .25s var(--ease),opacity .2s;transform-origin:12px 12px}
+.menu-toggle[aria-expanded="true"] .l1{transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .l2{opacity:0}
+.menu-toggle[aria-expanded="true"] .l3{transform:translateY(-5px) rotate(-45deg)}
