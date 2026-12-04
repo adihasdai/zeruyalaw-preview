@@ -552,3 +552,6 @@ footer .cols{grid-template-columns:1.3fr 1fr 1.1fr .8fr}
 @media (max-width:680px){.banner-doc{opacity:.13}}
 /* contract drawing removed (Dec 2026): restore the column lines on desktop */
 .banner-bg::before{opacity:1}
+/* mobile bar icons */
+.mobile-bar .btn{gap:8px}
+.mobile-bar .mb-ic{width:19px;height:19px;flex:none;color:var(--gold-2)}
