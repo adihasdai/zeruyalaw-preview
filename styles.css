@@ -914,3 +914,26 @@ html[dir=rtl] input[dir=ltr]{text-align:right}
 }
 /* hover effect on every practice row, not only the LPA row */
 @media (min-width:681px){.areas li:nth-child(n) a:hover{background:var(--ivory-2);padding-inline:20px}}
+
+/* ===== Top bar (5 Dec 2026): phone and a labelled language switch above the header ===== */
+.topbar{background:#0f1d22;color:#b5bec0;font-size:13px;border-bottom:1px solid var(--night-line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:38px}
+.tb-phone{display:inline-flex;align-items:center;gap:8px;color:#d6dcdd;text-decoration:none;font-weight:500;letter-spacing:.02em;transition:color .2s}
+.tb-phone svg{width:15px;height:15px;color:var(--gold-2);flex:none}
+.tb-phone:hover{color:#fff}
+.tb-lang{display:inline-flex;align-items:center;gap:8px}
+.tb-globe{width:15px;height:15px;color:var(--gold-2);flex:none}
+.tb-label{font-family:Rubik,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a9b3b6}
+.tb-codes{display:inline-flex;align-items:center;margin-inline-start:6px;border-inline-start:1px solid var(--night-line);padding-inline-start:10px;gap:2px}
+.tb-codes a{color:#d6dcdd;text-decoration:none;font-size:12.5px;font-weight:500;padding:3px 8px;border:1px solid transparent;transition:color .2s,border-color .2s}
+.tb-codes a:hover{color:#fff;border-color:rgba(196,160,138,.4)}
+.tb-codes a.is-cur{color:var(--gold-2);border-color:rgba(196,160,138,.45)}
+/* header is now just menu and logo */
+.hdr-actions,.lang-dd,.nav-langs{display:none !important}
+@media (max-width:680px){
+  .topbar{font-size:12.5px}
+  .topbar .wrap{height:36px;gap:10px}
+  .tb-label{font-size:11px;letter-spacing:.1em}
+  .tb-codes{margin-inline-start:2px;padding-inline-start:6px}
+  .tb-codes a{padding:2px 6px;font-size:12px}
+}
