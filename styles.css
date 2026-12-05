@@ -937,3 +937,15 @@ html[dir=rtl] input[dir=ltr]{text-align:right}
   .tb-codes{margin-inline-start:2px;padding-inline-start:6px}
   .tb-codes a{padding:2px 6px;font-size:12px}
 }
+
+/* ===== Smaller inner-page titles (Adi, 5 Dec 2026): a compact header, not half the screen ===== */
+.page-hero{padding:48px 0 44px}
+.page-hero .crumbs{margin-bottom:14px}
+.page-hero h1{font-size:clamp(28px,2.6vw,40px);line-height:1.25;max-width:860px;margin-bottom:16px}
+.page-hero h1::after{margin-top:16px}
+.page-hero .lead{font-size:17px}
+@media (max-width:680px){
+  .page-hero{padding:34px 0 32px}
+  .page-hero h1{font-size:25px}
+  .page-hero .lead{font-size:15.5px}
+}
