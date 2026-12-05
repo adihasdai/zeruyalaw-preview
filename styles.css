@@ -865,3 +865,52 @@ html[dir=rtl] input[dir=ltr]{text-align:right}
   .areas .is-key h3{color:var(--ink)}
   .areas .is-key a:hover h3{color:var(--brown)}
 }
+/* contact: centred title, form and details side by side on one line (Dec 2026) */
+.contact-head{text-align:center;max-width:640px;margin:0 auto 48px}
+.contact-head h2{margin:0 0 12px}
+.contact-head h2::after{margin-inline:auto}
+.contact-head .contact-intro{margin:0}
+.contact-grid{align-items:stretch;gap:40px}
+.contact-grid > div:not(.ccards){display:flex;flex-direction:column}
+.contact-grid .cform{flex:1;display:flex;flex-direction:column}
+.contact-grid .cform .form-privacy{margin-top:auto;padding-top:14px}
+.ccards{padding-top:0;align-content:stretch;grid-auto-rows:1fr}
+@media (max-width:1060px){.ccards{grid-auto-rows:auto}}
+@media (max-width:680px){.contact-head{margin-bottom:28px}}
+@media (max-width:680px){form .row{gap:0}.cform .field{margin-bottom:18px}}
+/* large faint CZ monogram behind the banner on desktop too (Dec 2026) */
+@media (min-width:681px){
+  .banner-mono{display:block;position:absolute;inset-inline:0;top:50%;transform:translateY(-52%);text-align:center;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:clamp(380px,36vw,520px);line-height:1;color:rgba(235,230,227,.03);direction:ltr;pointer-events:none;letter-spacing:-.04em}
+  .banner-mono span{color:rgba(196,160,138,.06)}
+  .banner-bg::before{opacity:.45}
+}
+/* centred section title (articles) */
+.sec-head-center{display:block;text-align:center}
+.sec-head-center h2::after{margin-inline:auto}
+/* article category tags on a dark-green chip */
+.articles .cat{align-self:flex-start;background:var(--night);color:var(--gold-2);padding:4px 12px;font-size:12.5px;line-height:1.5}
+/* centre the arrow inside the circle (the hidden "learn more" text was taking a row) */
+@media (min-width:681px){.areas .ar-more{display:flex;align-items:center;justify-content:center;gap:0;line-height:0}}
+/* the logo box is LTR, so on Hebrew pages push it to the left edge explicitly */
+@media (max-width:1060px){html[dir=rtl] .brand{margin-left:0;margin-right:auto}}
+/* desktop header: menu on the right, logo at the left edge, languages and phone beside the logo */
+@media (min-width:1061px){
+  nav.main{order:1}
+  .hdr-actions{order:2;margin-right:auto;margin-left:0}
+  html[dir=rtl] .brand{order:3}
+}
+.photo-wide{height:auto;object-position:center 30%}
+/* mobile tiles: brown instead of white (Adi, 5 Dec 2026) */
+@media (max-width:680px){
+  .areas li:nth-child(2),.areas li:nth-child(3),.areas li:nth-child(6){--t-bg:var(--brown);--t-h:#fff;--t-p:#eadfd8;--t-ic:#e2c9b8;--t-fr:rgba(226,201,184,.35)}
+  .areas li:nth-child(2) a,.areas li:nth-child(3) a,.areas li:nth-child(6) a{box-shadow:none}
+}
+/* mobile: every heading centred, with its copper rule centred under it (Adi, 5 Dec 2026) */
+@media (max-width:680px){
+  h1,h2,.sec-head,.sec-head p,.page-hero .crumbs,.page-hero .lead,.lpa-in > div:first-child{text-align:center}
+  .sec-head h2::after,.contact h2::after,.lpa h2::after,.creds h2::after,.faq h2::after,.aside h3::after,.page-hero h1::after{margin-inline:auto}
+  .page-hero h1{margin-inline:auto}
+  .page-hero .lead,.sec-head p{margin-inline:auto}
+}
+/* hover effect on every practice row, not only the LPA row */
+@media (min-width:681px){.areas li:nth-child(n) a:hover{background:var(--ivory-2);padding-inline:20px}}
